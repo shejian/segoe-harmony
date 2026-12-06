@@ -1,0 +1,15 @@
+# generated / downloaded, never commit
+vendor/
+build/
+*.zip
+logs/
+check-*.png
+
+# python
+__pycache__/
+*.pyc
+
+# editor / os
+.vs/
+Thumbs.db
+desktop.ini
